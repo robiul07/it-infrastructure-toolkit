@@ -1,0 +1,6 @@
+timestamp,account,event
+2026-01-01T09:00:00Z,lab-user-01,success
+2026-01-01T09:01:00Z,lab-user-02,failure
+2026-01-01T09:02:00Z,lab-user-02,failure
+2026-01-01T09:03:00Z,lab-user-03,success
+2026-01-01T09:04:00Z,lab-user-02,failure
